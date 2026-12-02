@@ -18,6 +18,7 @@
     <div class="left-column">
             <img src="your_content/images/Sally.png"
                  alt="The yellow dog Sally holding an orb of power that seems to be sparking, she herself looks concerned and strained.">
+    </div>
 
     <div class="right-column-layout">
 	
@@ -35,6 +36,7 @@
 		
 		<h2>The comic is just starting!</h2>
 		<p>More will be unfolding so check out the comic as the setting expands!</p>
+	</div>
     </div>
 </div>
 <div>
